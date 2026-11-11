@@ -1,0 +1,15 @@
+# Raw Zenodo CSVs (~450 MB, too big for GitHub; download link is in the README)
+data/raw/
+
+# Large generated outputs (re-created by running the notebook)
+data/processed/*.csv
+
+# Python / Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
