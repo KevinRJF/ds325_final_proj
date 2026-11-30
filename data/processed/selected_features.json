@@ -10,11 +10,16 @@
     "avg_word_len",
     "digit_ratio",
     "sender_has_display_name",
-    "sender_domain_len",
     "sentiment_neg",
     "money_mentions",
+    "sender_domain_len",
     "sender_domain_dots",
-    "sender_local_digits"
+    "sender_local_digits",
+    "subj_len_words",
+    "subj_caps_ratio",
+    "avg_sentence_len",
+    "caps_ratio",
+    "url_count"
   ],
   "inner": [
     "credential_terms_per_100w",
