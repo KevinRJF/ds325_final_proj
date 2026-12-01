@@ -1,0 +1,8 @@
+,two_stage_pipeline,single_3class_model,difference
+ham_recall,0.9489,0.9443,0.0046
+ham_precision,0.9569,0.9555,0.0014
+spam_recall,0.9395,0.9387,0.0008
+spam_precision,0.9442,0.9395,0.0047
+phishing_recall,0.9297,0.9504,-0.0207
+phishing_precision,0.8233,0.8439,-0.0206
+macro_f1,0.9227,0.9276,-0.0049

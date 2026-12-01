@@ -2,8 +2,6 @@
 data/raw/
 
 # Large generated outputs (re-created by running the notebook)
-data/processed/*.csv
-!data/processed/features.csv
 
 # Python / Jupyter clutter
 __pycache__/
@@ -15,3 +13,5 @@ venv/
 .DS_Store
 Thumbs.db
 *.joblib
+data/processed/emails_sampled.csv
+.jupyter/
