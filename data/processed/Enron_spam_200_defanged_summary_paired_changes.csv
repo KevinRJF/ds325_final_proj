@@ -1,0 +1,5 @@
+version,messages,changed_prediction,changed_to_ham,changed_to_spam,changed_to_phishing,exact_spam_recall_change,abnormal_detection_rate_change
+light,200,65,4,43,18,0.11499999999999999,0.10499999999999998
+heavy,200,68,0,43,25,0.10999999999999999,0.135
+shortened,200,73,13,56,4,0.21999999999999997,0.07500000000000007
+formal,200,66,0,54,12,0.21499999999999997,0.14

@@ -15,3 +15,6 @@ Thumbs.db
 *.joblib
 data/processed/emails_sampled.csv
 .jupyter/
+
+.env
+

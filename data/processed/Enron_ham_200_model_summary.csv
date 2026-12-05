@@ -1,0 +1,6 @@
+version,messages,false_positives,false_positive_rate,predicted_spam,predicted_phishing,changed_from_original
+original,200,20,0.1,20,0,0
+light,200,110,0.55,72,38,104
+heavy,200,168,0.84,115,53,162
+shortened,200,120,0.6,94,26,117
+formal,200,168,0.84,126,42,163

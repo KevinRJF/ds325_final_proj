@@ -1,0 +1,5 @@
+version,messages,new_false_positives,resolved_false_positives,prediction_changed,false_positive_rate_change,change_ci_95_low,change_ci_95_high
+formal,200,155,7,163,0.74,0.665,0.81
+heavy,200,154,6,162,0.74,0.67,0.805
+light,200,95,5,104,0.45,0.375,0.525
+shortened,200,108,8,117,0.5,0.42,0.58
